@@ -1,0 +1,8 @@
+To check whether the set1 is subset of set2 we use :
+
+boolean result =set2.containsAll(set1)
+
+To sort an array:
+Arrays.sort(name of array);
+
+
